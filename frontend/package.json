@@ -1,4 +1,4 @@
-{
+ {
   "name": "loan-default-frontend",
   "private": true,
   "version": "1.0.0",
@@ -9,12 +9,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@vitejs/plugin-react": "^6.0.4",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.2"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^6.0.4",
+    "react-router-dom": "^7.18.2",
     "vite": "^8.2.0"
-  }
+  },
+  "devDependencies": {}
 }
